@@ -1,0 +1,13 @@
+### CREATE a new patient entity
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Sky Tech",
+  "email": "skytech2959@gmail.com",
+  "address": "78 Ahero",
+  "dateOfBirth": "2005-10-09",
+  "registeredDate": "2026-07-23"
+}
+
+###

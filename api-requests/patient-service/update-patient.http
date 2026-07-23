@@ -1,0 +1,13 @@
+### UPDATES patient entity
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174002
+Content-Type: application/json
+
+{
+  "name": "Kennedy Polyhedron",
+  "email": "skytech2959@gmail.com",
+  "address": "787 Migori",
+  "dateOfBirth": "2005-10-09",
+  "registeredDate": "2026-07-23"
+}
+
+###
